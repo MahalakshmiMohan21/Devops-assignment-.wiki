@@ -14,3 +14,12 @@
 **2.**Create ,add, commit and push the file to the remote repo****
 
 ![Screenshot (9)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/13c509c9-c35b-4041-b952-0e2e018a5211)
+
+**Q3:**
+**1.configure Jenkins with the user name of your register number**
+
+![Screenshot (4)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/65873bea-0a9a-4834-bb79-4ed755de96d0)
+
+**2.create a freestyle project with the user name of REGISTER_NAME_CI_JOB to display your register number using echo command**
+
+
