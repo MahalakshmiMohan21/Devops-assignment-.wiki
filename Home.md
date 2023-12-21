@@ -22,4 +22,5 @@
 
 **2.create a freestyle project with the user name of REGISTER_NAME_CI_JOB to display your register number using echo command**
 
+![Screenshot (5)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/bec3fe81-cf60-4e2f-86d0-90aa4f0f623b)
 
