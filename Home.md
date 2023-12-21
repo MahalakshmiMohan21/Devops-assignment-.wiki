@@ -24,3 +24,15 @@
 
 ![Screenshot (5)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/bec3fe81-cf60-4e2f-86d0-90aa4f0f623b)
 
+**Q4:**
+**1.Edit the app to display the below mentioned details**
+
+![Screenshot (6)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/fd61a51d-977e-4ab9-95ec-618e15efb110)
+
+2.Test the app locally 
+
+![Screenshot (7)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/ce4400c6-181c-4c3f-bbbf-ef77661ea011)
+
+
+
+
