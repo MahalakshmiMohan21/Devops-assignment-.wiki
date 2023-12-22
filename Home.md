@@ -7,7 +7,7 @@
 ![Screenshot (3)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/68b0c016-89b9-4242-8d9f-1ed91a96ef55)
 
 **Q2:**
-**1. **Create aremoote repo in github account with the name as register_number****
+**1. **Create a remote repo in github account with the name as register_number****
 
 ![Screenshot (8)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/55f0cc2b-2342-427b-8233-f3b6a3334f6f)
 
