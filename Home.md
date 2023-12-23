@@ -59,6 +59,18 @@
 ![Screenshot (18)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/e78a8775-58d1-4e86-9b6b-f16b00076086)
 
 
+Q3:
+
+1.download and install Grafana
+![Screenshot (23)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/178984bb-0ec1-4fd1-a6e7-f46e42819cab)
+
+2.configure prometheus as a data source in grafana.
+![Screenshot (27)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/2fed8fb4-6fb5-456c-ba83-f3c7ba9fc047)
+
+3.Create a simple Grafana dashboard that visualizes metric collected by prometheus
+![Screenshot (30)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/56b22d6c-8140-4a0c-b003-b4fc8fc2f142)
+
+
 
 
 
