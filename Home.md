@@ -37,4 +37,13 @@
 
 
 
+**ASSIGNMENT:2**
+**Q3:**
+1.download and install prometheus 
+![Screenshot (14)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/be3b0112-5ebe-4e54-9a88-869d4493b639)
+
+
+
+
+
 
