@@ -53,7 +53,8 @@
 
 **3.confirm that prometheus is up and running by accessing its web interface **
 ![Screenshot (21)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/74f22033-6e40-4f46-8eaa-6ef74f74ef85)
-![Screenshot (20)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/4da31798-ccb3-495c-aed3-2fc47c0691f2)
+![Screenshot (25)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/42b27d52-1efd-4181-a602-6fefbdacb43e)
+
 
 **4.check the "Targets" page to ensure that prometheus is successfully scraping metrics.**
 ![Screenshot (18)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/e78a8775-58d1-4e86-9b6b-f16b00076086)
