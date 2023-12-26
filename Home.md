@@ -43,7 +43,7 @@
 
 **ASSIGNMENT 2:**
 
-Q2: containerization and orchestration|Docker
+**Q2: containerization and orchestration|Docker**
 
 ![Screenshot (32)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/6f3cd7ab-3074-401b-a24f-d5ced4c90b80)
 
