@@ -47,7 +47,7 @@
 
 ![Screenshot (32)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/6f3cd7ab-3074-401b-a24f-d5ced4c90b80)
 
-**Q3: Prometheus **
+**Q3: Prometheus**
 
 **1.download and install prometheus**
 ![Screenshot (14)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/be3b0112-5ebe-4e54-9a88-869d4493b639)
@@ -55,7 +55,7 @@
 **2.configure prometheus to scrape basic metrics from the machine itself**
 ![Screenshot (19)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/9c641f79-d6bb-4382-95ba-0ff01339995c)
 
-**3.confirm that prometheus is up and running by accessing its web interface **
+**3.confirm that prometheus is up and running by accessing its web interface**
 ![Screenshot (21)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/74f22033-6e40-4f46-8eaa-6ef74f74ef85)
 ![Screenshot (25)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/42b27d52-1efd-4181-a602-6fefbdacb43e)
 
@@ -64,7 +64,7 @@
 ![Screenshot (18)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/e78a8775-58d1-4e86-9b6b-f16b00076086)
 
 
-**Q4: Grafana **
+**Q4: Grafana**
 
 **1.download and install Grafana**
 ![Screenshot (23)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/178984bb-0ec1-4fd1-a6e7-f46e42819cab)
