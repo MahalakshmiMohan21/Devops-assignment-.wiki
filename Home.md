@@ -48,7 +48,7 @@
 ![Screenshot (32)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/6f3cd7ab-3074-401b-a24f-d5ced4c90b80)
 
 
-**Q3: Prometheus **
+****Q3: Prometheus ****
 
 **1.download and install prometheus**
 ![Screenshot (14)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/be3b0112-5ebe-4e54-9a88-869d4493b639)
