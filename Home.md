@@ -43,7 +43,7 @@
 
 **ASSIGNMENT 2:**
 
-**Q3:**
+**Q3: Prometheus **
 
 **1.download and install prometheus**
 ![Screenshot (14)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/be3b0112-5ebe-4e54-9a88-869d4493b639)
@@ -60,7 +60,7 @@
 ![Screenshot (18)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/e78a8775-58d1-4e86-9b6b-f16b00076086)
 
 
-**Q4:**
+**Q4: Grafana **
 
 **1.download and install Grafana**
 ![Screenshot (23)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/178984bb-0ec1-4fd1-a6e7-f46e42819cab)
