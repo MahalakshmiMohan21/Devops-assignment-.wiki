@@ -71,7 +71,10 @@
 **3.Create a simple Grafana dashboard that visualizes metric collected by prometheus**
 ![Screenshot (30)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/56b22d6c-8140-4a0c-b003-b4fc8fc2f142)
 
+**Q8: Dev.to.post:**
 
+**1. Post URL:**
+https://dev.to/mahalakshmimohan21/bandit-tool-kf5
 
 
 
