@@ -53,7 +53,14 @@
 
 **Q2: containerization and orchestration|Docker**
 
+**1.download and install Docker**
+
 ![Screenshot (32)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/6f3cd7ab-3074-401b-a24f-d5ced4c90b80)
+
+**2. create an account in Dockerhub with the personal email ID**
+
+![Screenshot (36)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/836f6b87-5ab3-49c5-94f0-c6bfe30f0642)
+
 
 **Q3: Prometheus**
 
