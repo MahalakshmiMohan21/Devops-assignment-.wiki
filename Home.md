@@ -77,6 +77,9 @@
 **1.download and install Grafana**
 ![Screenshot (23)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/178984bb-0ec1-4fd1-a6e7-f46e42819cab)
 
+![Screenshot (24)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/9e01ab79-c7a3-4545-8501-b443591f527b)
+
+
 **2.configure prometheus as a data source in grafana**.
 ![Screenshot (27)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/2fed8fb4-6fb5-456c-ba83-f3c7ba9fc047)
 
