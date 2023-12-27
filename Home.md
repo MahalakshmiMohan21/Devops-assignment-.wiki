@@ -23,9 +23,17 @@
 
 **1.configure Jenkins with the user name of your register number**
 
+![Screenshot (34)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/e7c5f18a-9f7b-4af4-a6d4-48c163b66592)
+
+
+**2.create a freestyle project with the user name of REGISTER_NAME_CI_JOB**
+
 ![Screenshot (4)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/65873bea-0a9a-4834-bb79-4ed755de96d0)
 
-**2.create a freestyle project with the user name of REGISTER_NAME_CI_JOB to display your register number using echo command**
+![Screenshot (35)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/e105bdb7-4193-418c-acb1-0d9dc57b7090)
+
+
+**3.display your register number using echo command**
 
 ![Screenshot (5)](https://github.com/MahalakshmiMohan21/Devops-assignment-/assets/147132248/bec3fe81-cf60-4e2f-86d0-90aa4f0f623b)
 
